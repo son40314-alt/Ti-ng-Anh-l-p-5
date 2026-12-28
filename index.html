@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="TutorQuest — Ứng dụng web mã nguồn mở ôn tập từ vựng, ngữ pháp, luyện nói, chơi game học tập và giao/chấm bài tập đa giáo trình." />
+  <title>TutorQuest — Ôn tập &amp; Giao bài tập đa giáo trình</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar" role="banner">
+      <div class="topbar-inner">
+        <a href="#/home" class="brand" aria-label="Trang chủ TutorQuest">
+          <span class="brand-logo" aria-hidden="true">
+            <img src="assets/favicon.svg" alt="" width="36" height="36" />
+          </span>
+          <span class="brand-text">
+            <strong id="brand-pack-title">TutorQuest</strong>
+            <small id="brand-subtitle">Học vui mỗi ngày</small>
+          </span>
+        </a>
+
+        <div class="topbar-stats" aria-live="polite">
+          <button type="button" class="stat-pill star-pill" id="btn-top-stars" title="Sao thưởng">
+            <span class="stat-icon">★</span>
+            <span id="top-stars-count">0</span>
+          </button>
+          <div class="stat-pill streak-pill" title="Chuỗi ngày học liên tiếp">
+            <span class="stat-icon">🔥</span>
+            <span id="top-streak-count">0</span>
+          </div>
+          <button type="button" class="chip-btn" id="btn-toggle-vi" title="Bật/tắt gợi ý tiếng Việt">
+            VI: <span id="top-vi-state">Bật</span>
+          </button>
+          <button type="button" class="chip-btn" id="btn-toggle-sound" title="Bật/tắt âm thanh">
+            <span id="top-sound-icon">🔊</span>
+          </button>
+          <button type="button" class="chip-btn teacher-chip" id="btn-open-teacher" title="Góc giáo viên / phụ huynh">
+            🎓 <span class="hide-xs">Góc giáo viên</span>
+          </button>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="#/home" class="nav-tab" data-route="home">🗺️ <span>Bản đồ</span></a>
+        <a href="#/flashcards" class="nav-tab" data-route="flashcards">🃏 <span>Thẻ từ</span></a>
+        <a href="#/games" class="nav-tab" data-route="games">🎮 <span>Trò chơi</span></a>
+        <a href="#/speaking" class="nav-tab" data-route="speaking">🎤 <span>Luyện nói</span></a>
+        <a href="#/stickers" class="nav-tab" data-route="stickers">🏅 <span>Sticker</span></a>
+        <a href="#/assignment" class="nav-tab nav-tab-hw" data-route="assignment" id="nav-assignment-tab">📝 <span>Bài tập</span><span class="nav-badge hidden" id="nav-hw-badge">!</span></a>
+      </nav>
+    </header>
+
+    <main id="view-root" class="main-content" tabindex="-1"></main>
+
+    <footer class="app-footer">
+      <div class="footer-inner">
+        <span>TutorQuest Open Engine (MIT License) • Dữ liệu lưu cục bộ trên trình duyệt, không cần tài khoản.</span>
+        <span id="footer-pack-info"></span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Global Modal Root -->
+  <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true"></div>
+
+  <!-- Toast Container -->
+  <div id="toast-root" class="toast-container" aria-live="polite"></div>
+
+  <!-- Core Engine (ordered plain scripts so file:// works without CORS as well as Netlify HTTPS) -->
+  <script src="src/core/utils.js"></script>
+  <script src="src/core/icons.js"></script>
+  <script src="src/core/schema-validator.js"></script>
+  <script src="src/core/storage-adapter.js"></script>
+  <script src="src/core/pack-registry.js"></script>
+  <script src="src/core/leitner.js"></script>
+  <script src="src/core/speaking.js"></script>
+  <script src="src/core/grader.js"></script>
+
+  <!-- Curriculum Packs (remove lets-go-4-5e line if publishing a clean open-source fork) -->
+  <script src="packs/demo-sample/pack.js"></script>
+  <script src="packs/lets-go-4-5e/pack.js"></script>
+
+  <!-- UI Views -->
+  <script src="src/ui/view-home.js"></script>
+  <script src="src/ui/view-flashcards.js"></script>
+  <script src="src/ui/view-games.js"></script>
+  <script src="src/ui/view-speaking.js"></script>
+  <script src="src/ui/view-stickers.js"></script>
+  <script src="src/ui/view-assignment.js"></script>
+  <script src="src/ui/view-teacher.js"></script>
+  <script src="src/ui/app.js"></script>
+</body>
+</html>
