@@ -1,0 +1,14 @@
+# Local OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Personal / copyrighted textbook packs (keep private, do NOT push to public GitHub)
+packs/lets-go-4-5e/
+packs/private-*/
+
+# Optional logs / build outputs
+*.log
+*.zip
+node_modules/
