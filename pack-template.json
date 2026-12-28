@@ -1,0 +1,64 @@
+{
+  "manifest": {
+    "id": "my-custom-pack",
+    "title": "Tên giáo trình của bạn",
+    "subtitle": "Gói nội dung tùy biến",
+    "subject": "english",
+    "language": {
+      "target": "en-US",
+      "support": "vi-VN"
+    },
+    "modules": [
+      "flashcards",
+      "games",
+      "speaking",
+      "assignments"
+    ],
+    "themeColor": "#0D9488",
+    "version": "1.0.0",
+    "licenseNotice": "Nội dung tự biên soạn"
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1: Chủ đề mẫu",
+      "shortTitle": "Unit 1",
+      "icon": "book",
+      "vocab": [
+        {
+          "id": "u1_v1",
+          "word": "hello",
+          "meaning": "xin chào",
+          "group": "Core",
+          "example": "Hello, how are you?",
+          "icon": "star"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Mẫu câu chào hỏi",
+          "pattern": "Hello! I am [Name].",
+          "vi": "Xin chào! Mình là [Tên].",
+          "example": "Hello! I am Minh."
+        }
+      ],
+      "phonics": [],
+      "questions": [
+        {
+          "id": "u1_q1",
+          "type": "mcq",
+          "prompt": "___ are you?",
+          "choices": [
+            "How",
+            "What",
+            "Where"
+          ],
+          "answer": "How",
+          "explain": "Dùng How để hỏi thăm sức khỏe.",
+          "points": 1
+        }
+      ]
+    }
+  ],
+  "reviews": []
+}

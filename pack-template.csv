@@ -1,0 +1,10 @@
+row_type,unit_id,unit_title,item_id,group_or_type,prompt_or_word,meaning_or_choices,answer,example_or_explanation,points
+vocab,u1,Unit 1: Sample Topic,u1_v1,Words,apple,quả táo,,I like eating an apple.,1
+vocab,u1,Unit 1: Sample Topic,u1_v2,Words,book,quyển sách,,This is my English book.,1
+phonics,u1,Unit 1: Sample Topic,u1_p1,ch|sh,chicken|chair|shell|fish,ch|ch|sh|sh,,Phân biệt âm ch và sh,1
+grammar,u1,Unit 1: Sample Topic,u1_g1,Pattern,I like + N/V-ing,Tôi thích làm gì / thứ gì,,I like reading books.,0
+question,u1,Unit 1: Sample Topic,u1_q1,mcq,She ___ an apple.,eat|eats|eating,eats,Chủ ngữ She thêm -s vào động từ.,1
+question,u1,Unit 1: Sample Topic,u1_q2,fill_blank,We go to school ___ bus.,by|in|on,by,Đi bằng phương tiện dùng by.,1
+question,u1,Unit 1: Sample Topic,u1_q3,order,Sắp xếp thành câu đúng,I / books / reading / like,I like reading books.,I + like + V-ing.,2
+question,u1,Unit 1: Sample Topic,u1_q4,category_sort,Phân loại từ theo âm ch / sh,ch|sh,chicken:ch|shell:sh|chair:ch,Nhấn từng từ để xếp vào đúng nhóm.,2
+question,u1,Unit 1: Sample Topic,u1_q5,read_aloud,Đọc to câu sau: I like reading books.,,I like reading books.,Chú ý phát âm rõ âm cuối.,2

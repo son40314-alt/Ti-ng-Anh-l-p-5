@@ -1,0 +1,139 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TutorQuest Curriculum Pack",
+  "type": "object",
+  "required": [
+    "manifest",
+    "units"
+  ],
+  "properties": {
+    "manifest": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "subject",
+        "language",
+        "modules"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 2
+        },
+        "title": {
+          "type": "string"
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "subject": {
+          "type": "string"
+        },
+        "language": {
+          "type": "object",
+          "required": [
+            "target",
+            "support"
+          ],
+          "properties": {
+            "target": {
+              "type": "string"
+            },
+            "support": {
+              "type": "string"
+            }
+          }
+        },
+        "modules": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "flashcards",
+              "games",
+              "speaking",
+              "assignments",
+              "reading",
+              "phonics",
+              "treasure_hunt"
+            ]
+          }
+        },
+        "themeColor": {
+          "type": "string"
+        },
+        "licenseNotice": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        }
+      }
+    },
+    "units": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "shortTitle": {
+            "type": "string"
+          },
+          "subtitle": {
+            "type": "string"
+          },
+          "icon": {
+            "type": "string"
+          },
+          "vocab": {
+            "type": "array"
+          },
+          "grammar": {
+            "type": "array"
+          },
+          "phonics": {
+            "type": "array"
+          },
+          "reading": {
+            "type": "object"
+          },
+          "speakingPrompts": {
+            "type": "array"
+          },
+          "sortActivity": {
+            "type": "object"
+          },
+          "memoryPairs": {
+            "type": "array"
+          },
+          "questions": {
+            "type": "array"
+          }
+        }
+      }
+    },
+    "reviews": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "afterUnits",
+          "questions"
+        ]
+      }
+    }
+  }
+}
